@@ -1,10 +1,10 @@
-import { loadBirthdays, loadFifaRanking, loadJapanH2h, loadMatches, loadMeta, loadPhotos, loadPlayers, loadRankings, loadRecords, loadSearch, loadTeams, loadTournament, loadTournaments } from './data.js?v=1.3.2';
-import { el, replace, rubyEl, rubyNodes } from './dom.js?v=1.3.2';
-import { prepareIndex } from './search.js?v=1.3.2';
-import { STRINGS } from './strings.js?v=1.3.2';
-import { countriesView, countryView, creditsView, errorView, homeView, japanView, matchView, meikanView, notFoundView, photoCreditsView, playerView, rankingsView, recordsView, searchView, tournamentView } from './views.js?v=1.3.2';
-import { VERSION } from './version.js?v=1.3.2';
-import { backDecision } from './navigation.js?v=1.3.2';
+import { loadBirthdays, loadFifaRanking, loadJapanH2h, loadMatches, loadMeta, loadPhotos, loadPlayers, loadRankings, loadRecords, loadSearch, loadTeams, loadTournament, loadTournaments } from './data.js?v=1.3.3';
+import { el, replace, rubyEl, rubyNodes } from './dom.js?v=1.3.3';
+import { prepareIndex } from './search.js?v=1.3.3';
+import { STRINGS } from './strings.js?v=1.3.3';
+import { countriesView, countryView, creditsView, errorView, homeView, japanView, matchView, meikanView, notFoundView, photoCreditsView, playerView, rankingsView, recordsView, searchView, tournamentView } from './views.js?v=1.3.3';
+import { VERSION } from './version.js?v=1.3.3';
+import { backDecision } from './navigation.js?v=1.3.3';
 
 const root = document.querySelector('#app');
 

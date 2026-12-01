@@ -1,14 +1,14 @@
-import { buildBracket } from './bracket.js?v=1.3.2';
-import { bracketState, stackedBracketLayout } from './bracket-layout.js?v=1.3.2';
-import { el, rubyEl, rubyNodes, text } from './dom.js?v=1.3.2';
-import { formatDate, formatMinute, groupLabel, playerLabel, signed, tournamentTitle } from './format.js?v=1.3.2';
-import { search as runSearch } from './search.js?v=1.3.2';
-import { AWARD_LABELS, AWARD_ORDER, stageLabel, STRINGS } from './strings.js?v=1.3.2';
-import { VERSION } from './version.js?v=1.3.2';
-import { rubyPlain } from './ruby.js?v=1.3.2';
-import { rubyReading } from './ruby.js?v=1.3.2';
-import { fold } from './fold.js?v=1.3.2';
-import { ageInYears } from './ages.js?v=1.3.2';
+import { buildBracket } from './bracket.js?v=1.3.3';
+import { bracketState, stackedBracketLayout } from './bracket-layout.js?v=1.3.3';
+import { el, rubyEl, rubyNodes, text } from './dom.js?v=1.3.3';
+import { formatDate, formatMinute, groupLabel, playerLabel, signed, tournamentTitle } from './format.js?v=1.3.3';
+import { search as runSearch } from './search.js?v=1.3.3';
+import { AWARD_LABELS, AWARD_ORDER, stageLabel, STRINGS } from './strings.js?v=1.3.3';
+import { VERSION } from './version.js?v=1.3.3';
+import { rubyPlain } from './ruby.js?v=1.3.3';
+import { rubyReading } from './ruby.js?v=1.3.3';
+import { fold } from './fold.js?v=1.3.3';
+import { ageInYears } from './ages.js?v=1.3.3';
 
 function flagIcon(code) {
   return el('img', {
