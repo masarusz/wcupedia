@@ -8,7 +8,7 @@ Built for two children (aged 8 and 10) to browse on an iPad.
 
 A static site: no accounts, no tracking, no server.
 
-> Status: v1.3.2 complete. The site covers every tournament and match, countries,
+> Status: v1.3.3 complete. The site covers every tournament and match, countries,
 > players and squads, search and rankings, records, and a dedicated Japan feature.
 
 ## Features
@@ -77,6 +77,20 @@ when GitHub rate-limits. Exit codes: 0 `Deploy verified`, 1 `DEPLOY FAILED`,
 3 `DEPLOY UNVERIFIED (rate-limited)`.
 
 ## Changelog
+
+### v1.3.3 — 2026-12-01
+
+- FIFAランキング updated to the 25 November 2026 release (was 18 November 2026).
+  The next release is due on 31 March 2027.
+- Next release date: English and Japanese Wikipedia both say 16 December 2026,
+  but FIFA's own ranking page says 31 March 2027, so FIFA's date is used.
+- Movement: English Wikipedia still carried older movement for 142 countries
+  and gave 7 October 2026 as the previous release. FIFA's API confirms those
+  142 kept their rank, so they are shown as unchanged; only Portugal, Brazil
+  and Morocco moved. FIFA's schedule gives 18 November 2026 as the previous
+  release, so that date is used.
+- Spain's points (rank 1): English Wikipedia says 2004.48, Japanese Wikipedia
+  says 2004.08. FIFA's ranking API gives 2004.484416, so 2004.48 is used.
 
 ### v1.3.2 — 2026-11-19
 

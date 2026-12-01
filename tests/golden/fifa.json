@@ -1,7 +1,7 @@
 {
- "_about": "Independent oracle for the FIFA ranking: the top-55 table in the Japanese Wikipedia article FIFAランキング (2026-11-18 release), parsed from raw wikitext. nextUpdate is the article's 次回発表予定日 (2026年12月16日), which matches the en.wikipedia module's data.next. Written from that source, NOT from curated/fifa-ranking.json or public/data, so it can catch a bad transcription in either. One exception, settled by FIFA's own ranking API: ja.wikipedia gives Spain (rank 1) 2004.08, FIFA's API gives 2004.484416, so 2004.48 is used. Codes are mapped to Wcupedia team keys where a page exists; MLI and VEN have no page.",
- "releaseDate": "2026-11-18",
- "nextUpdate": "2026-12-16",
+ "_about": "Independent oracle for the FIFA ranking: the top-55 table in the Japanese Wikipedia article FIFAランキング (2026-11-25 release), parsed from raw wikitext. Written from that source, NOT from curated/fifa-ranking.json or public/data, so it can catch a bad transcription in either. Two exceptions, settled by FIFA: (1) ja.wikipedia gives Spain (rank 1) 2004.08, FIFA's API gives 2004.484416, so 2004.48 is used. (2) nextUpdate: the article's 次回発表予定日 (2026年12月16日) and the en.wikipedia module's data.next (2026-12-16) agree with each other, but FIFA's own ranking page (read 2026-12-01) gives 2027-03-31 as the next official update; the owner approved using FIFA's date for this release only. Codes are mapped to Wcupedia team keys where a page exists; MLI and VEN have no page.",
+ "releaseDate": "2026-11-25",
+ "nextUpdate": "2027-03-31",
  "top55": [
   {
    "rank": 1,
@@ -25,18 +25,18 @@
   },
   {
    "rank": 5,
-   "code": "MAR",
-   "points": 1809.37
-  },
-  {
-   "rank": 6,
    "code": "PRT",
    "points": 1801.28
   },
   {
-   "rank": 7,
+   "rank": 6,
    "code": "BRA",
    "points": 1800.91
+  },
+  {
+   "rank": 7,
+   "code": "MAR",
+   "points": 1791.35
   },
   {
    "rank": 8,
@@ -91,7 +91,7 @@
   {
    "rank": 18,
    "code": "SEN",
-   "points": 1655.34
+   "points": 1680.44
   },
   {
    "rank": 19,

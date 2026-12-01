@@ -1,4 +1,4 @@
-import { rubyPlain } from './ruby.js?v=1.3.2';
+import { rubyPlain } from './ruby.js?v=1.3.3';
 
 const ALLOWED_ATTRIBUTES = new Set([
   'alt', 'aria-current', 'aria-hidden', 'aria-label', 'aria-live', 'aria-pressed', 'class', 'colspan', 'href', 'id',

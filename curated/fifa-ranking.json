@@ -1,14 +1,15 @@
 {
- "_about": "Latest FIFA/Coca-Cola Men's World Ranking, transcribed from the English Wikipedia data module Module:SportsRankings/data/FIFA World Rankings (CC BY-SA 4.0), which cites FIFA as the publisher. Cross-checked row by row against the top-55 table in the Japanese Wikipedia article FIFAランキング; the two disagree on one point value and one movement (see _discrepancies) and agree on every rank; all 211 rows were also compared with FIFA's own ranking API. Country names come from the FIFA source and can differ from this site's English names (FIFA says Côte d'Ivoire, teams.json says Ivory Coast), so map on the team key, not the name. Rows carrying \"team\" refer to a Wcupedia country page; rows carrying \"name\"/\"flag\" are FIFA members that have never played a World Cup and so have no page. Refresh after each FIFA release.",
- "releaseDate": "2026-11-18",
- "previousDate": "2026-10-07",
- "nextUpdate": "2026-12-16",
+ "_about": "Latest FIFA/Coca-Cola Men's World Ranking, transcribed from the English Wikipedia data module Module:SportsRankings/data/FIFA World Rankings (CC BY-SA 4.0), which cites FIFA as the publisher. Cross-checked row by row against the top-55 table in the Japanese Wikipedia article FIFAランキング; the two disagree on one point value and 32 movements (see _discrepancies) and agree on every rank; all 211 rows were also compared with FIFA's own ranking API. Movement, previousDate and nextUpdate follow FIFA for the 2026-11-25 release (see _discrepancies). Country names come from the FIFA source and can differ from this site's English names (FIFA says Côte d'Ivoire, teams.json says Ivory Coast), so map on the team key, not the name. Rows carrying \"team\" refer to a Wcupedia country page; rows carrying \"name\"/\"flag\" are FIFA members that have never played a World Cup and so have no page. Refresh after each FIFA release.",
+ "releaseDate": "2026-11-25",
+ "previousDate": "2026-11-18",
+ "nextUpdate": "2027-03-31",
  "source": "https://en.wikipedia.org/wiki/Module:SportsRankings/data/FIFA_World_Rankings",
  "sourceLicence": "CC BY-SA 4.0",
  "publisher": "FIFA",
  "_discrepancies": [
-  "rank 1 Spain: the en.wikipedia data module says 2004.48; ja.wikipedia says 2004.08. Both values fit above rank 2 (1966.13), so the order could not decide it. FIFA's own ranking API (api.fifa.com rankingsbyschedule, schedule FRS_Male_Football_20261007, published 2026-11-18) gives 2004.484416, so 2004.48 is used.",
-  "rank 12 Switzerland, rank 116 Indonesia, rank 121 North Korea: the en.wikipedia data module still carries their 2026-10-07 movement (up 2, up 2, down 1), but each holds the same rank as in the 2026-10-07 release. ja.wikipedia shows Switzerland as unchanged (Indonesia and North Korea are outside its top 55), and FIFA's ranking API gives PrevRank equal to Rank for all three, so they are recorded as unchanged. The same API agrees with the module on the rank and rounded points of all 211 rows."
+  "rank 1 Spain: the en.wikipedia data module says 2004.48; ja.wikipedia says 2004.08. Both values fit above rank 2 (1966.13), so the order could not decide it. FIFA's own ranking API (api.fifa.com rankingsbyschedule, schedule FRS_Male_Football_20261118, published 2026-11-25) gives 2004.484416, so 2004.48 is used.",
+  "movement, 142 rows, and previousDate: the en.wikipedia data module still carries the movement from its 2026-11-18 revision for 142 rows and still gives 2026-10-07 as the previous release. FIFA's own ranking API (api.fifa.com rankingsbyschedule, schedule FRS_Male_Football_20261118, published 2026-11-25) gives PrevRank equal to Rank for all 142, so they are recorded as unchanged; ja.wikipedia agrees on the 32 in its top 55. Only Portugal (up 1), Brazil (up 1) and Morocco (down 2) moved, and the module agrees. FIFA's schedule list and ja.wikipedia both give 2026-11-18 as the previous release, so that is used for previousDate. This is over the refresh procedure's limit of 3 disagreements; the owner approved using FIFA's values for this release only. The same API agrees with the module on the rank and rounded points of all 211 rows.",
+  "nextUpdate: the en.wikipedia data module and ja.wikipedia both say 2026-12-16; FIFA's own ranking page (inside.fifa.com/fifa-rankings/world-ranking/men, read 2026-12-01) says the next official update is 2027-03-31 (nextUpdateDate 2027-03-31T12:00:00.000Z). The owner approved using FIFA's date for this release only, so 2027-03-31 is used."
  ],
  "rows": [
   {
@@ -37,24 +38,24 @@
   },
   {
    "rank": 5,
-   "points": 1809.37,
-   "move": "up",
-   "moveBy": 2,
-   "team": "MAR"
-  },
-  {
-   "rank": 6,
    "points": 1801.28,
-   "move": "down",
+   "move": "up",
    "moveBy": 1,
    "team": "PRT"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "points": 1800.91,
-   "move": "down",
+   "move": "up",
    "moveBy": 1,
    "team": "BRA"
+  },
+  {
+   "rank": 7,
+   "points": 1791.35,
+   "move": "down",
+   "moveBy": 2,
+   "team": "MAR"
   },
   {
    "rank": 8,
@@ -71,15 +72,13 @@
   {
    "rank": 10,
    "points": 1735.9,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "COL"
   },
   {
    "rank": 11,
    "points": 1730.22,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "team": "DEU"
   },
   {
@@ -91,22 +90,19 @@
   {
    "rank": 13,
    "points": 1723.64,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "team": "MEX"
   },
   {
    "rank": 14,
    "points": 1717.2,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "ITA"
   },
   {
    "rank": 15,
    "points": 1714.22,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "HRV"
   },
   {
@@ -123,7 +119,7 @@
   },
   {
    "rank": 18,
-   "points": 1655.34,
+   "points": 1680.44,
    "move": "same",
    "team": "SEN"
   },
@@ -166,64 +162,55 @@
   {
    "rank": 25,
    "points": 1586.12,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "team": "CAN"
   },
   {
    "rank": 26,
    "points": 1580.49,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "EGY"
   },
   {
    "rank": 27,
    "points": 1576.9,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "AUS"
   },
   {
    "rank": 28,
    "points": 1565.93,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "CIV"
   },
   {
    "rank": 29,
    "points": 1564.18,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "NGA"
   },
   {
    "rank": 30,
    "points": 1560.02,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "team": "KOR"
   },
   {
    "rank": 31,
    "points": 1559.89,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "team": "PRY"
   },
   {
    "rank": 32,
    "points": 1557.94,
-   "move": "down",
-   "moveBy": 4,
+   "move": "same",
    "team": "DZA"
   },
   {
    "rank": 33,
    "points": 1556.22,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "team": "TUR"
   },
   {
@@ -247,36 +234,31 @@
   {
    "rank": 37,
    "points": 1514.7,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "HUN"
   },
   {
    "rank": 38,
    "points": 1506.49,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "POL"
   },
   {
    "rank": 39,
    "points": 1503.08,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "COD"
   },
   {
    "rank": 40,
    "points": 1502.14,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "GRC"
   },
   {
    "rank": 41,
    "points": 1500.99,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "team": "WAL"
   },
   {
@@ -288,37 +270,32 @@
   {
    "rank": 43,
    "points": 1485.35,
-   "move": "up",
-   "moveBy": 4,
+   "move": "same",
    "name": "マリ",
    "flag": "ml"
   },
   {
    "rank": 44,
    "points": 1484.84,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "SCO"
   },
   {
    "rank": 45,
    "points": 1481.68,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "PAN"
   },
   {
    "rank": 46,
    "points": 1470.66,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "team": "SRB"
   },
   {
    "rank": 47,
    "points": 1469,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "team": "SVK"
   },
   {
@@ -330,51 +307,44 @@
   {
    "rank": 49,
    "points": 1462.01,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "team": "SVN"
   },
   {
    "rank": 50,
    "points": 1461.58,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "ベネズエラ",
    "flag": "ve"
   },
   {
    "rank": 51,
    "points": 1458.87,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "CHL"
   },
   {
    "rank": 52,
    "points": 1454.73,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "PER"
   },
   {
    "rank": 53,
    "points": 1451.42,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "team": "CZE"
   },
   {
    "rank": 54,
    "points": 1443.94,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "SAU"
   },
   {
    "rank": 55,
    "points": 1440,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "CRI"
   },
   {
@@ -398,94 +368,81 @@
   {
    "rank": 59,
    "points": 1422.07,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "ブルキナファソ",
    "flag": "bf"
   },
   {
    "rank": 60,
    "points": 1418.1,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "UZB"
   },
   {
    "rank": 61,
    "points": 1409.34,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "QAT"
   },
   {
    "rank": 62,
    "points": 1400.66,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "IRQ"
   },
   {
    "rank": 63,
    "points": 1395.22,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "NIR"
   },
   {
    "rank": 64,
    "points": 1392.58,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "team": "TUN"
   },
   {
    "rank": 65,
    "points": 1388.42,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "アルバニア",
    "flag": "al"
   },
   {
    "rank": 66,
    "points": 1385.91,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "ARE"
   },
   {
    "rank": 67,
    "points": 1376.81,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "team": "JAM"
   },
   {
    "rank": 68,
    "points": 1373.07,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "HND"
   },
   {
    "rank": 69,
    "points": 1367.02,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "GHA"
   },
   {
    "rank": 70,
    "points": 1361.15,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "team": "ISL"
   },
   {
    "rank": 71,
    "points": 1360.08,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "team": "CPV"
   },
   {
@@ -497,8 +454,7 @@
   {
    "rank": 73,
    "points": 1339.35,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "北マケドニア",
    "flag": "mk"
   },
@@ -519,53 +475,46 @@
   {
    "rank": 76,
    "points": 1329.25,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "ISR"
   },
   {
    "rank": 77,
    "points": 1324.74,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "モンテネグロ",
    "flag": "me"
   },
   {
    "rank": 78,
    "points": 1322.1,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "コソボ",
    "flag": "xk"
   },
   {
    "rank": 79,
    "points": 1315.8,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "BOL"
   },
   {
    "rank": 80,
    "points": 1305.25,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "ギニア",
    "flag": "gn"
   },
   {
    "rank": 81,
    "points": 1300.27,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "team": "CUW"
   },
   {
    "rank": 82,
    "points": 1298.49,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "オマーン",
    "flag": "om"
   },
@@ -578,54 +527,47 @@
   {
    "rank": 84,
    "points": 1283.46,
-   "move": "up",
-   "moveBy": 4,
+   "move": "same",
    "team": "NZL"
   },
   {
    "rank": 85,
    "points": 1281.5,
-   "move": "up",
-   "moveBy": 4,
+   "move": "same",
    "name": "ベナン",
    "flag": "bj"
   },
   {
    "rank": 86,
    "points": 1272.82,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "team": "HTI"
   },
   {
    "rank": 87,
    "points": 1269.58,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "ガボン",
    "flag": "ga"
   },
   {
    "rank": 88,
    "points": 1269.3,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "シリア",
    "flag": "sy"
   },
   {
    "rank": 89,
    "points": 1269.12,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "ウガンダ",
    "flag": "ug"
   },
   {
    "rank": 90,
    "points": 1257.91,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "タイ",
    "flag": "th"
   },
@@ -646,8 +588,7 @@
   {
    "rank": 93,
    "points": 1247.37,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "team": "BGR"
   },
   {
@@ -660,24 +601,21 @@
   {
    "rank": 95,
    "points": 1245.57,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "中国",
    "flag": "cn"
   },
   {
    "rank": 96,
    "points": 1243.72,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "バーレーン",
    "flag": "bh"
   },
   {
    "rank": 97,
    "points": 1234.29,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "グアテマラ",
    "flag": "gt"
   },
@@ -705,117 +643,102 @@
   {
    "rank": 101,
    "points": 1212.4,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "SLV"
   },
   {
    "rank": 102,
    "points": 1207.59,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "キルギス",
    "flag": "kg"
   },
   {
    "rank": 103,
    "points": 1204.81,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "ルクセンブルク",
    "flag": "lu"
   },
   {
    "rank": 104,
    "points": 1201.63,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "TTO"
   },
   {
    "rank": 105,
    "points": 1200.61,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "コモロ",
    "flag": "km"
   },
   {
    "rank": 106,
    "points": 1191.69,
-   "move": "up",
-   "moveBy": 7,
+   "move": "same",
    "name": "リビア",
    "flag": "ly"
   },
   {
    "rank": 107,
    "points": 1186.03,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "ガンビア",
    "flag": "gm"
   },
   {
    "rank": 108,
    "points": 1184.52,
-   "move": "down",
-   "moveBy": 5,
+   "move": "same",
    "name": "赤道ギニア",
    "flag": "gq"
   },
   {
    "rank": 109,
    "points": 1182.26,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "マダガスカル",
    "flag": "mg"
   },
   {
    "rank": 110,
    "points": 1181.01,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "アルメニア",
    "flag": "am"
   },
   {
    "rank": 111,
    "points": 1173.14,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "レバノン",
    "flag": "lb"
   },
   {
    "rank": 112,
    "points": 1170.61,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "タンザニア",
    "flag": "tz"
   },
   {
    "rank": 113,
    "points": 1169.87,
-   "move": "up",
-   "moveBy": 7,
+   "move": "same",
    "team": "TGO"
   },
   {
    "rank": 114,
    "points": 1168.91,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "ニジェール",
    "flag": "ne"
   },
   {
    "rank": 115,
    "points": 1168.82,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "ケニア",
    "flag": "ke"
   },
@@ -829,32 +752,28 @@
   {
    "rank": 117,
    "points": 1164.58,
-   "move": "up",
-   "moveBy": 5,
+   "move": "same",
    "name": "エストニア",
    "flag": "ee"
   },
   {
    "rank": 118,
    "points": 1161.77,
-   "move": "down",
-   "moveBy": 8,
+   "move": "same",
    "name": "モーリタニア",
    "flag": "mr"
   },
   {
    "rank": 119,
    "points": 1160.72,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "カザフスタン",
    "flag": "kz"
   },
   {
    "rank": 120,
    "points": 1159.01,
-   "move": "up",
-   "moveBy": 4,
+   "move": "same",
    "name": "ギニアビサウ",
    "flag": "gw"
   },
@@ -867,48 +786,42 @@
   {
    "rank": 122,
    "points": 1150.24,
-   "move": "down",
-   "moveBy": 4,
+   "move": "same",
    "name": "スーダン",
    "flag": "sd"
   },
   {
    "rank": 123,
    "points": 1150.18,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "フェロー諸島",
    "flag": "fo"
   },
   {
    "rank": 124,
    "points": 1145.18,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "アゼルバイジャン",
    "flag": "az"
   },
   {
    "rank": 125,
    "points": 1145.08,
-   "move": "down",
-   "moveBy": 6,
+   "move": "same",
    "name": "ルワンダ",
    "flag": "rw"
   },
   {
    "rank": 126,
    "points": 1143.92,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "ジンバブエ",
    "flag": "zw"
   },
   {
    "rank": 127,
    "points": 1137.97,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "キプロス",
    "flag": "cy"
   },
@@ -922,32 +835,28 @@
   {
    "rank": 129,
    "points": 1135.95,
-   "move": "down",
-   "moveBy": 6,
+   "move": "same",
    "name": "ナミビア",
    "flag": "na"
   },
   {
    "rank": 130,
    "points": 1127.22,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "マラウイ",
    "flag": "mw"
   },
   {
    "rank": 131,
    "points": 1126.5,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "シエラレオネ",
    "flag": "sl"
   },
   {
    "rank": 132,
    "points": 1108.33,
-   "move": "up",
-   "moveBy": 5,
+   "move": "same",
    "name": "ニカラグア",
    "flag": "ni"
   },
@@ -967,112 +876,98 @@
   {
    "rank": 135,
    "points": 1095.85,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "フィリピン",
    "flag": "ph"
   },
   {
    "rank": 136,
    "points": 1095.49,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "ドミニカ共和国",
    "flag": "do"
   },
   {
    "rank": 137,
    "points": 1094.13,
-   "move": "down",
-   "moveBy": 5,
+   "move": "same",
    "name": "コンゴ共和国",
    "flag": "cg"
   },
   {
    "rank": 138,
    "points": 1085.04,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "ブルンジ",
    "flag": "bi"
   },
   {
    "rank": 139,
    "points": 1082.99,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "ボツワナ",
    "flag": "bw"
   },
   {
    "rank": 140,
    "points": 1082.67,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "ガイアナ",
    "flag": "gy"
   },
   {
    "rank": 141,
    "points": 1079.99,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "インド",
    "flag": "in"
   },
   {
    "rank": 142,
    "points": 1078.65,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "トルクメニスタン",
    "flag": "tm"
   },
   {
    "rank": 143,
    "points": 1078.08,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "リベリア",
    "flag": "lr"
   },
   {
    "rank": 144,
    "points": 1071.78,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "エチオピア",
    "flag": "et"
   },
   {
    "rank": 145,
    "points": 1066.8,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "ラトビア",
    "flag": "lv"
   },
   {
    "rank": 146,
    "points": 1063.93,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "リトアニア",
    "flag": "lt"
   },
   {
    "rank": 147,
    "points": 1063.63,
-   "move": "up",
-   "moveBy": 3,
+   "move": "same",
    "name": "レソト",
    "flag": "ls"
   },
   {
    "rank": 148,
    "points": 1059.45,
-   "move": "down",
-   "moveBy": 4,
+   "move": "same",
    "name": "イエメン",
    "flag": "ye"
   },
@@ -1086,40 +981,35 @@
   {
    "rank": 150,
    "points": 1049.66,
-   "move": "down",
-   "moveBy": 5,
+   "move": "same",
    "name": "中央アフリカ共和国",
    "flag": "cf"
   },
   {
    "rank": 151,
    "points": 1035.95,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "ソロモン諸島",
    "flag": "sb"
   },
   {
    "rank": 152,
    "points": 1035.23,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "香港",
    "flag": "hk"
   },
   {
    "rank": 153,
    "points": 1033.44,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "フィジー",
    "flag": "fj"
   },
   {
    "rank": 154,
    "points": 1032.87,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "セントクリストファー・ネイビス",
    "flag": "kn"
   },
@@ -1140,16 +1030,14 @@
   {
    "rank": 157,
    "points": 1019.36,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "モルドバ",
    "flag": "md"
   },
   {
    "rank": 158,
    "points": 1018.7,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "タヒチ島",
    "flag": "pf"
   },
@@ -1163,55 +1051,48 @@
   {
    "rank": 160,
    "points": 1005.9,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "バヌアツ",
    "flag": "vu"
   },
   {
    "rank": 161,
    "points": 1004,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "マルタ",
    "flag": "mt"
   },
   {
    "rank": 162,
    "points": 997.75,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "team": "CUB"
   },
   {
    "rank": 163,
    "points": 989.8,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "セントルシア",
    "flag": "lc"
   },
   {
    "rank": 164,
    "points": 989.77,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "アンティグア・バーブーダ",
    "flag": "ag"
   },
   {
    "rank": 165,
    "points": 981.33,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "セントビンセント・グレナディーン",
    "flag": "vc"
   },
   {
    "rank": 166,
    "points": 979.28,
-   "move": "down",
-   "moveBy": 2,
+   "move": "same",
    "name": "エスワティニ",
    "flag": "sz"
   },
@@ -1225,16 +1106,14 @@
   {
    "rank": 168,
    "points": 968.96,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "グレナダ",
    "flag": "gd"
   },
   {
    "rank": 169,
    "points": 968.07,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "アフガニスタン",
    "flag": "af"
   },
@@ -1255,16 +1134,14 @@
   {
    "rank": 172,
    "points": 935.93,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "モルディブ",
    "flag": "mv"
   },
   {
    "rank": 173,
    "points": 930.53,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "アンドラ",
    "flag": "ad"
   },
@@ -1278,24 +1155,21 @@
   {
    "rank": 175,
    "points": 921.59,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "モントセラト",
    "flag": "ms"
   },
   {
    "rank": 176,
    "points": 920.83,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "カンボジア",
    "flag": "kh"
   },
   {
    "rank": 177,
    "points": 918.87,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "チャイニーズ・タイペイ",
    "flag": "tw"
   },
@@ -1316,16 +1190,14 @@
   {
    "rank": 180,
    "points": 896.85,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "チャド",
    "flag": "td"
   },
   {
    "rank": 181,
    "points": 893.94,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "ベリーズ",
    "flag": "bz"
   },
@@ -1339,48 +1211,42 @@
   {
    "rank": 183,
    "points": 889.53,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "アルバ",
    "flag": "aw"
   },
   {
    "rank": 184,
    "points": 885.98,
-   "move": "up",
-   "moveBy": 2,
+   "move": "same",
    "name": "ドミニカ国",
    "flag": "dm"
   },
   {
    "rank": 185,
    "points": 885.67,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "スリランカ",
    "flag": "lk"
   },
   {
    "rank": 186,
    "points": 882.38,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "エリトリア",
    "flag": "er"
   },
   {
    "rank": 187,
    "points": 880.17,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "ラオス",
    "flag": "la"
   },
   {
    "rank": 188,
    "points": 877.87,
-   "move": "down",
-   "moveBy": 1,
+   "move": "same",
    "name": "クック諸島",
    "flag": "ck"
   },
@@ -1450,32 +1316,28 @@
   {
    "rank": 198,
    "points": 835.64,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "トンガ",
    "flag": "to"
   },
   {
    "rank": 199,
    "points": 826.39,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "ソマリア",
    "flag": "so"
   },
   {
    "rank": 200,
    "points": 825.92,
-   "move": "up",
-   "moveBy": 1,
+   "move": "same",
    "name": "ジブラルタル",
    "flag": "gi"
   },
   {
    "rank": 201,
    "points": 825,
-   "move": "down",
-   "moveBy": 3,
+   "move": "same",
    "name": "ケイマン諸島",
    "flag": "ky"
   },
